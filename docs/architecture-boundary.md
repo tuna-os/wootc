@@ -12,7 +12,7 @@ that turns an attached empty block device into a bootable Linux root.
 
 | Component | Notes |
 |---|---|
-| Windows installer adapters (`app/`) | Wails, headless and RPC adapt into the shared install policy and engine. Image policy/hardware assessment is separate from the provisioner that installs the target. |
+| Windows installer adapters (`app/`) | The headless subcommands (`install`, `status`, `uninstall`) and the `--native-serve` RPC server of the WinUI shell adapt into the shared install policy and engine. Image policy/hardware assessment is separate from the provisioner that installs the target. |
 | Boot chain | BCD one-shot → signed shim+grub → kernel on ESP. Wubi-style; nothing bootc about it. |
 | Root-disk hosting | NTFS-hosted raw disk and dracut attach hook (`platform/dracut/99wootc-boot`); managed VM and native paths have distinct readiness gates. |
 | User Data Bridge (`payload/migration/`) | Windows-folder links, copies, Steam bridge, browser import, conversion and policy; preserve existing target content independently of deployment backend. |
@@ -60,7 +60,7 @@ sync mechanics, state.json, reboot — is orchestration and stays.
 
 `app/install_policy.go` checks admission with explicit dependencies for the
 system, catalogue, platform, space and profile, not `App`/frontend state.
-`app/install_engine.go` owns the execution sequence. Wails, CLI and RPC must not
+`app/install_engine.go` owns the execution sequence. The CLI and RPC must not
 grow a second copy of policy or privileged install operations. Preparation
 stages the image and checks hardware before Fast Startup changes or
 creation of `root.disk`. A hardware warning or partial inventory is not a

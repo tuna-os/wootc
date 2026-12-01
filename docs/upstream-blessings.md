@@ -105,8 +105,9 @@ Not a description — the actual thing:
 
 1. **The branded walkthrough.** Their build's four screens, generated from
    their own assets: [branded-walkthroughs.md](branded-walkthroughs.md).
-   Every image there is produced by `tests/gui/branded-walkthrough.spec.js`
-   from `app/branding/<brand>/`, so it is what a user would really see.
+   The images there are mock screens of the old Wails app, made from
+   `app/branding/<brand>/` by a test that #346 removed. They do not show
+   the current native setup.
 2. **The provenance record.** Where each asset came from, in their own
    published branding: [`app/branding/README.md`](../app/branding/README.md)
    § Asset provenance. This answers "where did you get our logo" before it
