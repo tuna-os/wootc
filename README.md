@@ -2,6 +2,9 @@
 
 <p align="center"><strong>Goal: try Linux inside Windows, keep your work, and choose native boot later.</strong></p>
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`windows/`). This repository keeps its history and its released assets.
+
 <p align="center">
   <a href="https://github.com/tuna-os/wootc/releases/latest"><img src="https://img.shields.io/github/v/release/tuna-os/wootc?label=release&color=2eb9df" alt="Latest release"></a>
   <a href="https://github.com/tuna-os/wootc/actions/workflows/e2e-gui.yml"><img src="https://github.com/tuna-os/wootc/actions/workflows/e2e-gui.yml/badge.svg" alt="Nightly E2E"></a>
