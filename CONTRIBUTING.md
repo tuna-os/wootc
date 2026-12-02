@@ -1,5 +1,8 @@
 # Contributing to wootc
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`windows/`). This repository keeps its history and its released assets.
+
 <!-- hive-contribute-plea: donated-compute appeal, keep in sync across repos -->
 ## Contribute compute — no code needed
 
