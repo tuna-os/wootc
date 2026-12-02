@@ -1,5 +1,8 @@
 # wootc — Agent Guidance
 
+> **Development moved to [tuna-os/media-writer](https://github.com/tuna-os/media-writer)**
+> (`windows/`). This repository keeps its history and its released assets.
+
 ## Start here
 
 - **`docs/status.md#buildtest-matrix`** — the one current status source
